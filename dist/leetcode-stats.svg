@@ -14,7 +14,7 @@
       <rect width="490" height="195" rx="8" fill="#0d1117" stroke="#1f2937" stroke-width="1.5"/>
 
       <!-- Left Column (Submissions) -->
-      <text x="90" y="95" class="title">1,698</text>
+      <text x="90" y="95" class="title">1,697</text>
       <text x="90" y="125" class="label">Total Submissions</text>
       <text x="90" y="148" class="sublabel">Active Days: 320</text>
 
@@ -37,9 +37,9 @@
       <text x="245" y="148" class="sublabel-highlight">Top 11.88%</text>
 
       <!-- Right Column (Badges) -->
-      <text x="400" y="95" class="title">7</text>
+      <text x="400" y="95" class="title">8</text>
       <text x="400" y="125" class="label">Badges Earned</text>
-      <text x="400" y="148" class="sublabel" clip-path="url(#badge-clip)">365 Days Badge</text>
+      <text x="400" y="148" class="sublabel" clip-path="url(#badge-clip)">Annual Badge 2026</text>
     </a>
 
     <!-- Clip path to prevent long badge names from overflowing -->
